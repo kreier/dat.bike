@@ -1,5 +1,7 @@
 # dat.bike
 
+![GitHub License](https://img.shields.io/github/license/kreier/dat.bike)
+
 This repository is used to collect and document parts of the development of this Vietnamese electric motorcycle startup.
 
 ## Version 1
